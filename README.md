@@ -44,7 +44,7 @@ This analysis highlights customer churn patterns and provides insights into cust
 
 ## Power BI Dashboard Preview
 
-![Customer Churn Dashboard]("E:\Data Analyst\Projects\Customer Churn & Retention Analysis\png Images\Dashboard.png")
+![Customer Churn Dashboard]("Dashboard.png")
 
 
 
