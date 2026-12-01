@@ -43,6 +43,11 @@ The dataset contains 7,043 customer records and 21 relevant columns, including c
 This analysis highlights customer churn patterns and provides insights into customer retention. The dashboard helps present important business metrics and supports data-driven decision-making.
 
 
+## Power BI Dashboard Preview
+
+![Customer Churn Dashboard](Dashboard.png)
+
+
 
 
 
